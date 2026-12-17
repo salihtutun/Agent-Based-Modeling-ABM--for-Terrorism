@@ -13,5 +13,7 @@ You can read full paper (below) for understanding code and research...
 
 https://www.researchgate.net/publication/303692784_An_Agent_Based_Approach_for_Understanding_Complex_Terrorism_Behaviors
 
+---
 
+> Maintained by [Salih Tutun, PhD](https://github.com/salihtutun) · [Cobsmind](https://cobsmind.com/en/) · [WashU Olin](https://olin.wustl.edu)
 
